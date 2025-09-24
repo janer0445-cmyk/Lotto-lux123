@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lotto Lux - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="index.html" class="logo">Lotto Lux</a>
+                <ul class="nav-links">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="games.html"><i class="fas fa-gamepad"></i> Games</a></li>
+                    <li><a href="lottery.html"><i class="fas fa-ticket-alt"></i> Lottery</a></li>
+                    <li><a href="jackpot.html"><i class="fas fa-trophy"></i> Jackpot</a></li>
+                    <li><a href="casino.html"><i class="fas fa-dice"></i> Casino</a></li>
+                    <li><a href="offers.html"><i class="fas fa-gift"></i> Offers</a></li>
+                    <li><a href="deposit.html"><i class="fas fa-wallet"></i> Deposit</a></li>
+                    <li><a href="withdraw.html"><i class="fas fa-money-bill-wave"></i> Withdraw</a></li>
+                    <li><a href="me.html"><i class="fas fa-user"></i> Profile</a></li>
+                    <li><a href="admin.html" id="admin-link" style="display: none;"><i class="fas fa-user-shield"></i> Admin</a></li>
+                    <li class="auth-buttons">
+                        <a href="login.html" class="btn btn-login"><i class="fas fa-sign-in-alt"></i> Login</a>
+                        <a href="signup.html" class="btn btn-signup"><i class="fas fa-user-plus"></i> Signup</a>
+                        <button id="logout-btn" class="btn btn-logout" style="display: none;"><i class="fas fa-sign-out-alt"></i> Logout</button>
+                    </li>
+                </ul>
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="home-hero">
+        <div class="container">
+            <h1>Welcome to Lotto Lux!</h1>
+            <p>Your ultimate destination for thrilling lottery games and exciting casino experiences.</p>
+            <div class="hero-actions">
+                <a href="lottery.html" class="btn btn-primary">Play Lottery Now <i class="fas fa-arrow-right"></i></a>
+                <a href="games.html" class="btn btn-secondary">Explore Games <i class="fas fa-gamepad"></i></a>
+            </div>
+            <div class="jackpot-showcase">
+                <h2>Current Jackpot!</h2>
+                <div class="jackpot-amount">$ <span id="current-jackpot">1,250,000</span></div>
+                <p>Don't miss your chance to win big!</p>
+                <a href="jackpot.html" class="btn btn-accent">View Jackpot Details <i class="fas fa-external-link-alt"></i></a>
+            </div>
+        </div>
+    </main>
+
+    <section class="featured-offers">
+        <div class="container">
+            <h2>Featured Offers</h2>
+            <div class="offer-grid">
+                <div class="offer-card">
+                    <h3>Welcome Bonus</h3>
+                    <p>Get a 100% match on your first deposit!</p>
+                    <a href="offers.html" class="btn btn-claim">Claim Now <i class="fas fa-gift"></i></a>
+                </div>
+                <div class="offer-card">
+                    <h3>Free Spins Friday</h3>
+                    <p>Enjoy 50 free spins on selected slot games.</p>
+                    <a href="offers.html" class="btn btn-claim">Claim Now <i class="fas fa-gift"></i></a>
+                </div>
+                <div class="offer-card">
+                    <h3>Loyalty Rewards</h3>
+                    <p>Earn points with every game and redeem for prizes.</p>
+                    <a href="offers.html" class="btn btn-claim">Learn More <i class="fas fa-info-circle"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Lotto Lux. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
